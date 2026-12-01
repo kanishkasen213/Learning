@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/kanishkasen213/Learning/tree/master/0197-rising-temperature) |
+| [0596-classes-with-at-least-5-students](https://github.com/kanishkasen213/Learning/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/kanishkasen213/Learning/tree/master/0620-not-boring-movies) |
 | [1068-product-sales-analysis-i](https://github.com/kanishkasen213/Learning/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/kanishkasen213/Learning/tree/master/1070-product-sales-analysis-iii) |
